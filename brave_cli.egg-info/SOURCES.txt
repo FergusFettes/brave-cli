@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+brave_cli/__init__.py
+brave_cli.egg-info/PKG-INFO
+brave_cli.egg-info/SOURCES.txt
+brave_cli.egg-info/dependency_links.txt
+brave_cli.egg-info/entry_points.txt
+brave_cli.egg-info/requires.txt
+brave_cli.egg-info/top_level.txt

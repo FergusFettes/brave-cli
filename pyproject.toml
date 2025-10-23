@@ -1,0 +1,22 @@
+[project]
+name = "brave-cli"
+version = "0.1.0"
+description = "CLI for Brave Search API"
+readme = "README.md"
+authors = [{ name = "Fergus Fettes", email = "fergusfettes@gmail.com" }]
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "typer>=0.20.0",
+    "rich>=14.2.0",
+]
+
+[project.scripts]
+brave = "brave_cli:app"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["brave_cli"]
